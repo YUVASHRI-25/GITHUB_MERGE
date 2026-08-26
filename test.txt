@@ -1,2 +1,1 @@
-city:None
-name:Yuvashri
+city:chennai
